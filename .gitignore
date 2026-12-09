@@ -1,0 +1,11 @@
+# Dataset descargado automáticamente por el notebook
+spa-eng/
+spa-eng.zip
+gloveembedding.pkl
+*.part
+
+# Pesos demasiado grandes para GitHub (>100 MB); se reentrenan al correr el notebook
+checkpoints/keras_*_512.weights.h5
+
+.ipynb_checkpoints/
+__pycache__/
