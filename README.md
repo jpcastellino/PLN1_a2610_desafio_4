@@ -2,6 +2,12 @@
 
 Desafío 4 de Procesamiento de Lenguaje Natural 1 (CEIA, FIUBA, cohorte a2610).
 
+> ## ⚠️ MUY IMPORTANTE: pesos entrenados
+> Los modelos ya entrenados (incluido el de 512 unidades, que no entra en GitHub) están en Google Drive:
+> **https://drive.google.com/drive/folders/1cNR-6aXTqIArnbc7jy8bxWSsZ7sBZZit?usp=sharing**
+>
+> Para no reentrenar (con GPU tarda bastante), descargar el contenido de esa carpeta y ponerlo en `checkpoints/` junto al notebook. El notebook los detecta y los carga automáticamente.
+
 Se replica el traductor encoder-decoder con LSTM visto en clase, ampliando el dataset y la longitud de las secuencias, y se analiza el impacto del número de unidades LSTM.
 
 ## Contenido
@@ -29,7 +35,7 @@ jupyter lab a2610_Desafio_4.ipynb
 
 El notebook descarga solo el dataset (`spa-eng`) y los embeddings GloVe (con `gdown`) la primera vez.
 
-Pesos guardados: si existen en `checkpoints/` se cargan en vez de reentrenar. El de 512 unidades (>100 MB) no se sube al repo, así que se reentrena al correr el notebook. Para forzar el reentrenamiento completo, borrar la carpeta `checkpoints/`.
+Pesos guardados: si existen en `checkpoints/` se cargan en vez de reentrenar. El de 512 unidades (>100 MB) no se sube al repo: está en el Drive de arriba; si falta, se reentrena al correr el notebook. Para forzar el reentrenamiento completo, borrar la carpeta `checkpoints/`.
 
 Los checkpoints solo son válidos con el mismo pipeline de datos (misma semilla y configuración).
 
